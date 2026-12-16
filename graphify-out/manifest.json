@@ -1,0 +1,260 @@
+{
+  ".claude/skills/ui-ux-pro-max/scripts/core.py": {
+    "mtime": 1797437702.4921165,
+    "seen": 1797438599.1842077,
+    "ast_hash": "41d488b60b5bfb818c4b17413f7477c3",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/scripts/design_system.py": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.1842153,
+    "ast_hash": "c17f639b44756832e7c556bc65ba2d1d",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/scripts/search.py": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.1842186,
+    "ast_hash": "10012353bb7d92c645ea7ab245e461e6",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.1842203,
+    "ast_hash": "136d8ec87735cf5b77d70ad0adea59c0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/scripts/validate_data.py": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.184222,
+    "ast_hash": "9ea4300a8385a7377457dd6d1ee99224",
+    "semantic_hash": ""
+  },
+  ".mcp.json": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.1842232,
+    "ast_hash": "6a154e5d1de0dbe70ce2a0e44214647f",
+    "semantic_hash": ""
+  },
+  "industrial14/data/menu.json": {
+    "mtime": 1797437702.4942691,
+    "seen": 1797438599.1842248,
+    "ast_hash": "92dffd7f4905b32bb3dca54ec4553af4",
+    "semantic_hash": ""
+  },
+  "industrial14/script.js": {
+    "mtime": 1797437702.4986105,
+    "seen": 1797438599.1842258,
+    "ast_hash": "9be4fa73898be8064aeec00309349d88",
+    "semantic_hash": ""
+  },
+  "industrial14/style.css": {
+    "mtime": 1797437702.4986105,
+    "seen": 1797438599.1842268,
+    "ast_hash": "efe398be0527583e5a57539e83009e14",
+    "semantic_hash": ""
+  },
+  "verify-http.sh": {
+    "mtime": 1797437702.4986105,
+    "seen": 1797438599.184228,
+    "ast_hash": "374d2543d4cc2cbdedcc7f1680938d52",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/SKILL.md": {
+    "mtime": 1797437702.4814744,
+    "seen": 1797438599.1842294,
+    "ast_hash": "1681b2e1e657c20b6c409126f234fa82",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/references/pro-rules.md": {
+    "mtime": 1797437702.4867437,
+    "seen": 1797438599.1842306,
+    "ast_hash": "5e0f69d66caff34bb710c536062e8fb0",
+    "semantic_hash": ""
+  },
+  ".claude/skills/ui-ux-pro-max/references/quick-reference.md": {
+    "mtime": 1797437702.4921165,
+    "seen": 1797438599.1842318,
+    "ast_hash": "9e039b887010d11bfb1002b31815b929",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.1842327,
+    "ast_hash": "7e7002077f9d24707d752220af4bd5d8",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842341,
+    "ast_hash": "c4fe8f459255d3bcc8190235d7005e09",
+    "semantic_hash": ""
+  },
+  "industrial14/README.md": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842363,
+    "ast_hash": "54bcc5647c442091e6c56e53ee48b878",
+    "semantic_hash": ""
+  },
+  "industrial14/contatti.html": {
+    "mtime": 1797437702.4942691,
+    "seen": 1797438599.1842377,
+    "ast_hash": "88db4c1d6cddd555c6420471d0a0298f",
+    "semantic_hash": ""
+  },
+  "industrial14/galleria.html": {
+    "mtime": 1797437702.4942691,
+    "seen": 1797438599.1842396,
+    "ast_hash": "39a3755f1fd7f1ba26461e5b23443e9d",
+    "semantic_hash": ""
+  },
+  "industrial14/index.html": {
+    "mtime": 1797437702.4986105,
+    "seen": 1797438599.1842418,
+    "ast_hash": "0362779d4593823542b94f6449d84a83",
+    "semantic_hash": ""
+  },
+  "industrial14/menu.html": {
+    "mtime": 1797437702.4986105,
+    "seen": 1797438599.184243,
+    "ast_hash": "a3b60040264534e9346a45525ce945e0",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-insegna.webp": {
+    "mtime": 1797437702.4924986,
+    "seen": 1797438599.1842444,
+    "ast_hash": "dba06495f42e232c651913f0d111a510",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-interno.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842456,
+    "ast_hash": "dc0c1b244ff6b166a86ce51585f456fa",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-taglio-01.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842468,
+    "ast_hash": "c6be6465104a0fa5909118be8e407cb5",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-taglio-02.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842477,
+    "ast_hash": "5ff45b1aaf0deb2c8e81769d150b3af3",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-taglio-03.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.184249,
+    "ast_hash": "86213cd1fa0e7d0ec111adcba58eae64",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-taglio-04.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842499,
+    "ast_hash": "cba1587883f089f64ee99b861433d792",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-bergamo-team.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842508,
+    "ast_hash": "125b561df9e05c1f16b5028a69edcad0",
+    "semantic_hash": ""
+  },
+  "img/hermann-barbershop-logo.webp": {
+    "mtime": 1797437702.493375,
+    "seen": 1797438599.1842518,
+    "ast_hash": "8d922886e9e0db585b608bf9503f59f2",
+    "semantic_hash": ""
+  },
+  "industrial14/favicon.png": {
+    "mtime": 1797437702.4942691,
+    "seen": 1797438599.184253,
+    "ast_hash": "fe36de2e0054e2571b89f0eabcb35677",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-bar.jpg": {
+    "mtime": 1797437702.4942691,
+    "seen": 1797438599.184254,
+    "ast_hash": "47adc43f332100a61463e83b25b8cb26",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-esterno-notte.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.184255,
+    "ast_hash": "bf90b057f5cd7d2da973c181bf2b8155",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-filetto.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842563,
+    "ast_hash": "ea61793a5126832efba43cc196ff24e2",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-hamburger-bacon.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842573,
+    "ast_hash": "208e5382420cca963455323ad5bd7305",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-hamburger.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842582,
+    "ast_hash": "a617e7cddf244f4f6d4258f932e6c04c",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-logo.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842594,
+    "ast_hash": "280a6272c08230c1fcb82c5e70cb5979",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-pizza-burrata-fichi.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842606,
+    "ast_hash": "d46ba44d85aba93798d596c0f33cc698",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-pizza-crudo.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842616,
+    "ast_hash": "bfc1d386be098829af0da63a8ce346a0",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-pizza-diavola.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.1842628,
+    "ast_hash": "46675768ce7566aee8918d65a0b39c99",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-pizza-metro.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.184264,
+    "ast_hash": "815e6ddacb87f0b74d1377dd6aa13ae3",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-pizza-porcini-tartufo.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.184265,
+    "ast_hash": "f7076453af33ad0e3d9a8c75aed1cd46",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-pizzaiolo.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.184266,
+    "ast_hash": "a4c70e4434bef0250c742ebd0b8c3114",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-sala.jpg": {
+    "mtime": 1797437702.4958336,
+    "seen": 1797438599.184267,
+    "ast_hash": "c1ca2ff1374989b5f08937bc2e15ce5c",
+    "semantic_hash": ""
+  },
+  "industrial14/img/industrial14-spine-birra.jpg": {
+    "mtime": 1797437702.4986105,
+    "seen": 1797438599.184268,
+    "ast_hash": "0ca8d3fb4ea4d8686d7f35d4f8e48cc3",
+    "semantic_hash": ""
+  }
+}
